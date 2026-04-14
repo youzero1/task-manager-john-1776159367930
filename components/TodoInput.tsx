@@ -27,19 +27,19 @@ export default function TodoInput({ onAdd }: TodoInputProps) {
   };
 
   return (
-    <form onSubmit={handleSubmit} className="bg-white rounded-2xl shadow-sm border border-purple-100 p-4">
+    <form onSubmit={handleSubmit} className="bg-white rounded-2xl shadow-sm border border-orange-100 p-4">
       <div className="flex gap-3 mb-3">
         <input
           type="text"
           value={text}
           onChange={(e: React.ChangeEvent<HTMLInputElement>) => setText(e.target.value)}
           placeholder="What needs to be done?"
-          className="flex-1 px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-purple-300 focus:border-transparent text-gray-700 placeholder-gray-300 text-base"
+          className="flex-1 px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-orange-300 focus:border-transparent text-gray-700 placeholder-gray-300 text-base"
         />
         <button
           type="submit"
           disabled={!text.trim()}
-          className="px-6 py-3 bg-purple-600 text-white rounded-xl font-semibold hover:bg-purple-700 active:bg-purple-800 transition-colors disabled:opacity-40 disabled:cursor-not-allowed text-base"
+          className="px-6 py-3 bg-orange-500 text-white rounded-xl font-semibold hover:bg-orange-600 active:bg-orange-700 transition-colors disabled:opacity-40 disabled:cursor-not-allowed text-base"
         >
           Add
         </button>
@@ -53,7 +53,7 @@ export default function TodoInput({ onAdd }: TodoInputProps) {
             onClick={() => setPriority(opt.value)}
             className={`px-3 py-1 rounded-lg text-sm font-medium border transition-all ${
               priority === opt.value
-                ? opt.color + ' ring-2 ring-offset-1 ring-purple-300'
+                ? opt.color + ' ring-2 ring-offset-1 ring-orange-300'
                 : 'bg-gray-50 text-gray-400 border-gray-200 hover:bg-gray-100'
             }`}
           >

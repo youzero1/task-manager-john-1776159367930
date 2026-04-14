@@ -65,25 +65,25 @@ export default function TodoApp() {
   const completedCount = todos.filter((t) => t.completed).length;
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-violet-100 via-purple-50 to-indigo-100">
+    <div className="min-h-screen bg-gradient-to-br from-orange-100 via-amber-50 to-yellow-100">
       <div className="max-w-2xl mx-auto px-4 py-12">
         {/* Header */}
         <div className="text-center mb-10">
-          <h1 className="text-5xl font-bold text-purple-700 mb-2 tracking-tight">My Todos</h1>
-          <p className="text-purple-400 text-lg">Stay organized, stay productive</p>
+          <h1 className="text-5xl font-bold text-orange-600 mb-2 tracking-tight">My Todos</h1>
+          <p className="text-orange-400 text-lg">Stay organized, stay productive</p>
         </div>
 
         {/* Stats */}
         <div className="grid grid-cols-3 gap-4 mb-8">
-          <div className="bg-white rounded-2xl p-4 text-center shadow-sm border border-purple-100">
-            <div className="text-3xl font-bold text-purple-700">{todos.length}</div>
+          <div className="bg-white rounded-2xl p-4 text-center shadow-sm border border-orange-100">
+            <div className="text-3xl font-bold text-orange-600">{todos.length}</div>
             <div className="text-sm text-gray-500 mt-1">Total</div>
           </div>
-          <div className="bg-white rounded-2xl p-4 text-center shadow-sm border border-purple-100">
+          <div className="bg-white rounded-2xl p-4 text-center shadow-sm border border-orange-100">
             <div className="text-3xl font-bold text-blue-500">{activeCount}</div>
             <div className="text-sm text-gray-500 mt-1">Active</div>
           </div>
-          <div className="bg-white rounded-2xl p-4 text-center shadow-sm border border-purple-100">
+          <div className="bg-white rounded-2xl p-4 text-center shadow-sm border border-orange-100">
             <div className="text-3xl font-bold text-green-500">{completedCount}</div>
             <div className="text-sm text-gray-500 mt-1">Completed</div>
           </div>

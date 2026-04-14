@@ -40,7 +40,7 @@ export default function TodoItem({ todo, onToggle, onDelete, onEdit }: TodoItemP
       className={`bg-white rounded-2xl shadow-sm border transition-all duration-200 ${
         todo.completed
           ? 'border-gray-100 opacity-70'
-          : 'border-purple-100 hover:shadow-md hover:border-purple-200'
+          : 'border-orange-100 hover:shadow-md hover:border-orange-200'
       }`}
     >
       {isEditing ? (
@@ -50,11 +50,11 @@ export default function TodoItem({ todo, onToggle, onDelete, onEdit }: TodoItemP
             value={editText}
             onChange={(e: React.ChangeEvent<HTMLInputElement>) => setEditText(e.target.value)}
             autoFocus
-            className="flex-1 px-3 py-2 rounded-lg border border-purple-300 focus:outline-none focus:ring-2 focus:ring-purple-300 text-gray-700 text-base"
+            className="flex-1 px-3 py-2 rounded-lg border border-orange-300 focus:outline-none focus:ring-2 focus:ring-orange-300 text-gray-700 text-base"
           />
           <button
             type="submit"
-            className="px-4 py-2 bg-purple-600 text-white rounded-lg text-sm font-medium hover:bg-purple-700 transition-colors"
+            className="px-4 py-2 bg-orange-500 text-white rounded-lg text-sm font-medium hover:bg-orange-600 transition-colors"
           >
             Save
           </button>
@@ -73,8 +73,8 @@ export default function TodoItem({ todo, onToggle, onDelete, onEdit }: TodoItemP
             onClick={() => onToggle(todo.id)}
             className={`w-6 h-6 rounded-full border-2 flex items-center justify-center flex-shrink-0 transition-all ${
               todo.completed
-                ? 'bg-purple-500 border-purple-500'
-                : 'border-gray-300 hover:border-purple-400'
+                ? 'bg-orange-500 border-orange-500'
+                : 'border-gray-300 hover:border-orange-400'
             }`}
           >
             {todo.completed && (
@@ -106,7 +106,7 @@ export default function TodoItem({ todo, onToggle, onDelete, onEdit }: TodoItemP
             {!todo.completed && (
               <button
                 onClick={() => setIsEditing(true)}
-                className="p-2 text-gray-400 hover:text-purple-500 hover:bg-purple-50 rounded-lg transition-colors"
+                className="p-2 text-gray-400 hover:text-orange-500 hover:bg-orange-50 rounded-lg transition-colors"
                 title="Edit"
               >
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
